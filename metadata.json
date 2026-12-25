@@ -1,0 +1,6 @@
+{
+  "name": "Tidewood Retreats",
+  "description": "A curated collection of 8 coastal, forest, mountain, lake, and desert retreats across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
